@@ -1,0 +1,8 @@
+[parse] vars=310636  cláusulas=1156185  objetivo=64
+[stats] units=3072 bins=154456 trits=998656
+[xor] 230464 compuertas XOR detectadas (de 998656 cláusulas ternarias)
+[eval] fijadas=10034/310636 (3.2%)
+[out] salidas: unas=0 ceros=0 indef=64
+[free] entradas libres = 75338
+[seed] Activando var libre 65 -> salida 310573
+[check] objetivo satisfecho = 1

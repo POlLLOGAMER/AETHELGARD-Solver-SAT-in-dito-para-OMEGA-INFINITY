@@ -1,0 +1,9 @@
+[load] vars=310636 xors=230464 clauses-in-DB goal=64
+[up] fijas=5120
+[load] vars=310636 xors=230464 clauses-in-DB goal=64
+[g 1] seed=310573 free_in_BFS=305515
+[g 1] -> SAT! (2.2s, dec=5462)
+[g 1] post-repair: fails=2661 goal=1
+[load] vars=310636 xors=230464 clauses-in-DB goal=64
+[g 2] seed=310574 free_in_BFS=305515
+[g 2] -> SAT! (2.1s, dec=5573)
